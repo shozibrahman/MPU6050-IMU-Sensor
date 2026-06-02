@@ -632,7 +632,7 @@ loop() — read fresh data every loop:
 
 ---
 
-## Recommended Settings for Soccer Robot
+## Recommended Setup Settings 
 
 ```cpp
 void setupMPU6050() {
@@ -708,5 +708,3 @@ void setupMPU6050() {
 
 ---
 
-*Notes compiled from learning session — MPU6050 IMU Sensor via I2C*
-*Project: Soccer robot with GPS + altitude + IMU telemetry*
